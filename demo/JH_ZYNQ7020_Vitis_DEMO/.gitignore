@@ -1,0 +1,32 @@
+# Vivado generated files & caches
+**/*.cache/
+**/*.runs/
+**/*.hw/
+**/*.sim/
+**/*.gen/
+**/*.ip_user_files/
+**/.Xil/
+*.jou
+*.log
+*.rpt
+*.rpx
+*.dcp
+*.pb
+*.wdb
+*.wdf
+*.rst
+*.sdb
+vivado_pid*.str
+
+# Vitis workspace & build artifacts
+**/PS/Project/.metadata/
+**/PS/Project/RemoteSystemsTempFiles/
+**/PS/Project/.analytics
+**/PS/Project/design_1_wrapper/
+**/PS/Project/*_system/
+**/PS/Project/*/Debug/
+**/PS/Project/*/Release/
+**/PS/Project/*/_ide/
+**/PS/Project/*/.cproject
+**/PS/Project/*/.project
+**/PS/Project/*/*.prj

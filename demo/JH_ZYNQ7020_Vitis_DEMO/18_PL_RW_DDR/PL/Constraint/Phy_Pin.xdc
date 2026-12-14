@@ -1,0 +1,6 @@
+set_property IOSTANDARD LVCMOS33 [get_ports key_0]
+set_property IOSTANDARD LVCMOS33 [get_ports m00_axi_error_0]
+set_property IOSTANDARD LVCMOS33 [get_ports m00_axi_txn_done_0]
+set_property PACKAGE_PIN V15 [get_ports m00_axi_error_0]
+set_property PACKAGE_PIN V13 [get_ports m00_axi_txn_done_0]
+set_property PACKAGE_PIN W18 [get_ports key_0]

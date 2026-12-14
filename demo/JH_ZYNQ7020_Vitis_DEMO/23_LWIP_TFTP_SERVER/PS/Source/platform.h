@@ -1,0 +1,10 @@
+#ifndef __PLATFORM_H_
+#define __PLATFORM_H_
+
+void init_platform(void);
+void cleanup_platform(void);
+void platform_setup_timer(void);
+void platform_setup_interrupts(void);
+void platform_enable_interrupts(void);
+
+#endif

@@ -1,0 +1,8 @@
+set_property IOSTANDARD LVCMOS33 [get_ports CAN_0_0_rx]
+set_property IOSTANDARD LVCMOS33 [get_ports CAN_0_0_tx]
+set_property IOSTANDARD LVCMOS33 [get_ports CAN_1_0_rx]
+set_property IOSTANDARD LVCMOS33 [get_ports CAN_1_0_tx]
+set_property PACKAGE_PIN Y14 [get_ports CAN_0_0_rx]
+set_property PACKAGE_PIN AA14 [get_ports CAN_0_0_tx]
+set_property PACKAGE_PIN W15 [get_ports CAN_1_0_rx]
+set_property PACKAGE_PIN Y15 [get_ports CAN_1_0_tx]
